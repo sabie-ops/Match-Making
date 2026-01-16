@@ -1,0 +1,9 @@
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/main.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/test_part1_player.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/test_part1_array.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/test_part3.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/test_part4.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/test_part5.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/test-simulation.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/LENOVO/CLionProjects/fork-knight-niteka-sokoudjou/cmake-build-debug/CMakeFiles/rebuild_cache.dir
